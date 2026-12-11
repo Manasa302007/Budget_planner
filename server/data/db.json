@@ -1,0 +1,912 @@
+{
+  "users": [
+    {
+      "id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "email": "student@smartbudget.in",
+      "password_hash": "$2a$10$4B2AV92vZFi0DHEbuAU1huIPQbZWsRAjg2iUDOg7IVjCeFU28qDB.",
+      "name": "Student User",
+      "profile_type": "student",
+      "monthly_income": 8000,
+      "spending_limit": 6500,
+      "savings_target": 45000,
+      "current_savings": 12000,
+      "currency": "INR",
+      "dark_mode": false,
+      "notifications_enabled": true,
+      "onboarding_completed": true,
+      "created_at": "2026-11-28T09:56:53.280Z",
+      "updated_at": "2026-12-07T09:38:01.364Z"
+    },
+    {
+      "id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "email": "manasa@gmail.com",
+      "password_hash": "$2a$10$pCJNi4ZX9lBdb1pDLs12LOrTiGce3bJZ1vjwTR9n/oGpeTxuaEFu2",
+      "name": "manasa",
+      "profile_type": "student",
+      "monthly_income": 8000,
+      "spending_limit": 6500,
+      "savings_target": 45000,
+      "current_savings": 12000,
+      "currency": "INR",
+      "dark_mode": false,
+      "notifications_enabled": true,
+      "onboarding_completed": false,
+      "created_at": "2026-11-28T10:08:00.786Z",
+      "updated_at": "2026-11-28T10:08:00.786Z"
+    }
+  ],
+  "goals": [
+    {
+      "id": "5fe84294-f56d-4f7b-8787-767e761a4ba3",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "title": "Laptop Savings",
+      "category": "Laptop Savings",
+      "target_amount": 45000,
+      "saved_amount": 12000,
+      "deadline": "2027-05-27",
+      "icon": "laptop",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "2fa18018-9a6f-4c44-9db6-12a0d557238d",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "title": "Emergency Fund",
+      "category": "Emergency Fund",
+      "target_amount": 15000,
+      "saved_amount": 4500,
+      "deadline": "2027-07-26",
+      "icon": "shield",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "a6a90d5b-f046-4ba4-b456-b158a1e4f270",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "title": "Higher Education",
+      "category": "Higher Education",
+      "target_amount": 80000,
+      "saved_amount": 10000,
+      "deadline": "2027-11-28",
+      "icon": "graduation-cap",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "81596d75-0c0a-4673-8c38-5dae9d374d46",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "title": "Laptop Savings",
+      "category": "Laptop Savings",
+      "target_amount": 45000,
+      "saved_amount": 12000,
+      "deadline": "2027-05-27",
+      "icon": "laptop",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "8977431f-f9cf-4043-9138-e0387b8743cb",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "title": "Emergency Fund",
+      "category": "Emergency Fund",
+      "target_amount": 15000,
+      "saved_amount": 4500,
+      "deadline": "2027-07-26",
+      "icon": "shield",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "2666b0ae-d22f-4d85-9a0c-a337c6da13b7",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "title": "Higher Education",
+      "category": "Higher Education",
+      "target_amount": 80000,
+      "saved_amount": 10000,
+      "deadline": "2027-11-28",
+      "icon": "graduation-cap",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "cd97478e-4914-4de7-9ac5-58ddca9972af",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Hostel / PG Monthly Rent",
+      "amount": 2000,
+      "date": "2026-11-14",
+      "category": "Rent",
+      "payment_method": "UPI",
+      "description": "Monthly shared accommodation rent",
+      "source": "manual",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "434edc3a-5171-4967-af56-133eaecb50ad",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Monthly Grocery & Staples",
+      "amount": 1200,
+      "date": "2026-11-18",
+      "category": "Groceries",
+      "payment_method": "UPI",
+      "description": "Rice, dal, milk, vegetables, and essentials",
+      "source": "manual",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "fb74c8e7-d345-455c-9d56-773d98becc50",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Metro & Bus Pass",
+      "amount": 600,
+      "date": "2026-11-20",
+      "category": "Transportation",
+      "payment_method": "Debit Card",
+      "description": "Student monthly commute pass",
+      "source": "bank_sync",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "fa8eab44-f61b-4534-a646-8b94689610e0",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Course Books & Lab Notes",
+      "amount": 800,
+      "date": "2026-11-22",
+      "category": "Education",
+      "payment_method": "UPI",
+      "description": "Semester reference materials",
+      "source": "manual",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "a653f3d0-7cee-488c-a5f6-5dcadef80fd9",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Online Shopping - Headphones & Cable",
+      "amount": 1000,
+      "date": "2026-11-24",
+      "category": "Online Shopping",
+      "payment_method": "UPI",
+      "description": "E-commerce purchase (exceeded ₹800 budget)",
+      "source": "bank_sync",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "63130cb7-e4d3-459d-9ba5-67406ae17ea4",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Canteen & Weekend Dining",
+      "amount": 500,
+      "date": "2026-11-26",
+      "category": "Dining",
+      "payment_method": "Cash",
+      "description": "Meals with college friends",
+      "source": "manual",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "30a1a025-7def-452f-b4a5-762833251d61",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Laundry & Stationery",
+      "amount": 400,
+      "date": "2026-11-27",
+      "category": "Other",
+      "payment_method": "Cash",
+      "description": "Miscellaneous campus expenses",
+      "source": "manual",
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "405033b3-323b-49b2-9228-3312b4ae9754",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Hostel / PG Monthly Rent",
+      "amount": 2000,
+      "date": "2026-11-14",
+      "category": "Rent",
+      "payment_method": "UPI",
+      "description": "Monthly shared accommodation rent",
+      "source": "manual",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "d19b6e78-32a6-4d2f-a203-e91c47284d3a",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Monthly Grocery & Staples",
+      "amount": 1200,
+      "date": "2026-11-18",
+      "category": "Groceries",
+      "payment_method": "UPI",
+      "description": "Rice, dal, milk, vegetables, and essentials",
+      "source": "manual",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "6a846802-9d17-428e-80b7-bf6877fef63c",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Metro & Bus Pass",
+      "amount": 600,
+      "date": "2026-11-20",
+      "category": "Transportation",
+      "payment_method": "Debit Card",
+      "description": "Student monthly commute pass",
+      "source": "bank_sync",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "81e2a909-94a0-4123-b78f-174412474cb0",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Course Books & Lab Notes",
+      "amount": 800,
+      "date": "2026-11-22",
+      "category": "Education",
+      "payment_method": "UPI",
+      "description": "Semester reference materials",
+      "source": "manual",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "2bfeac89-abc9-4783-aaa7-d774fe19fd04",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Online Shopping - Headphones & Cable",
+      "amount": 1000,
+      "date": "2026-11-24",
+      "category": "Online Shopping",
+      "payment_method": "UPI",
+      "description": "E-commerce purchase (exceeded ₹800 budget)",
+      "source": "bank_sync",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "62d660ab-4807-4b8d-b9dc-b2fc98b8f017",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Canteen & Weekend Dining",
+      "amount": 500,
+      "date": "2026-11-26",
+      "category": "Dining",
+      "payment_method": "Cash",
+      "description": "Meals with college friends",
+      "source": "manual",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "044202ee-a6d4-4caf-9c1f-5a1a13349e15",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Laundry & Stationery",
+      "amount": 400,
+      "date": "2026-11-27",
+      "category": "Other",
+      "payment_method": "Cash",
+      "description": "Miscellaneous campus expenses",
+      "source": "manual",
+      "created_at": "2026-11-28T10:08:00.936Z"
+    }
+  ],
+  "budget_limits": [
+    {
+      "id": "a0ce3e5e-373a-4640-ab1d-e5a8f21e051e",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Rent",
+      "expense_type": "fixed",
+      "monthly_limit": 2600
+    },
+    {
+      "id": "8dac3036-18c1-4a1b-9142-8ec096c656b4",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Utilities",
+      "expense_type": "fixed",
+      "monthly_limit": 500
+    },
+    {
+      "id": "b0fe6500-7b48-4da4-a13c-8c734d7d4345",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Education",
+      "expense_type": "fixed",
+      "monthly_limit": 1000
+    },
+    {
+      "id": "c4c53194-2caa-4c5d-a616-26046443fb72",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Internet/Mobile",
+      "expense_type": "fixed",
+      "monthly_limit": 400
+    },
+    {
+      "id": "1c366d09-71ce-41ff-9974-8482b6343a8e",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Groceries",
+      "expense_type": "variable",
+      "monthly_limit": 1500
+    },
+    {
+      "id": "687a0906-a217-4a43-9e12-0b55d46bf535",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Dining",
+      "expense_type": "variable",
+      "monthly_limit": 600
+    },
+    {
+      "id": "43372071-d175-44f6-976c-81a6cb580a47",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Transportation",
+      "expense_type": "variable",
+      "monthly_limit": 700
+    },
+    {
+      "id": "0d661bc7-bd84-40ed-a0dd-23ee9bc5b3a6",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Entertainment",
+      "expense_type": "variable",
+      "monthly_limit": 500
+    },
+    {
+      "id": "3899ecc7-f547-4f34-84c5-476f166a7fec",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "category": "Online Shopping",
+      "expense_type": "variable",
+      "monthly_limit": 2100
+    },
+    {
+      "id": "8234acb9-7597-4fdf-ace3-8f0fcde6105a",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Rent",
+      "expense_type": "fixed",
+      "monthly_limit": 2000
+    },
+    {
+      "id": "d2636c93-95bf-4dad-96df-590f5ce3b5f8",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Utilities",
+      "expense_type": "fixed",
+      "monthly_limit": 500
+    },
+    {
+      "id": "901988c3-45f2-4ab5-add4-2080b24a21fd",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Education",
+      "expense_type": "fixed",
+      "monthly_limit": 1000
+    },
+    {
+      "id": "f8186f22-a26a-4282-b55d-007a9f41b7be",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Internet/Mobile",
+      "expense_type": "fixed",
+      "monthly_limit": 400
+    },
+    {
+      "id": "4967948f-c9a0-412d-bac9-181548e4eaf0",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Groceries",
+      "expense_type": "variable",
+      "monthly_limit": 1500
+    },
+    {
+      "id": "f7a3e3ab-bf48-402a-877a-4ef646d2ee18",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Dining",
+      "expense_type": "variable",
+      "monthly_limit": 600
+    },
+    {
+      "id": "eb515d88-56b2-4bde-9f84-6cb886417b11",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Transportation",
+      "expense_type": "variable",
+      "monthly_limit": 700
+    },
+    {
+      "id": "800eb385-2220-4f63-b422-fb651951c4b4",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Entertainment",
+      "expense_type": "variable",
+      "monthly_limit": 500
+    },
+    {
+      "id": "142f2a73-9a29-4c7e-8a05-4346fde3f6bf",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "category": "Online Shopping",
+      "expense_type": "variable",
+      "monthly_limit": 800
+    }
+  ],
+  "grocery_items": [
+    {
+      "id": "d73a88d8-baf7-4ac5-ac0b-5b126bf5dea2",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Basmati Rice (5 kg)",
+      "quantity": 1,
+      "unit": "pack",
+      "unit_price": 340,
+      "category": "Staples",
+      "purchased": true,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "3b36b570-db3a-445d-95a8-605f505ca00d",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Toor Dal (1 kg)",
+      "quantity": 1,
+      "unit": "kg",
+      "unit_price": 165,
+      "category": "Staples",
+      "purchased": true,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "bf49b2f0-9d2c-432b-84bd-811c104bc881",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Fresh Milk (1 L)",
+      "quantity": 4,
+      "unit": "L",
+      "unit_price": 64,
+      "category": "Dairy",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "bdd36822-9e7f-4f7c-b4c4-b9b7dca22465",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Whole Wheat Atta (5 kg)",
+      "quantity": 1,
+      "unit": "pack",
+      "unit_price": 235,
+      "category": "Staples",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "b4c40395-db9d-4888-a1eb-4b2c1e430408",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Cooking Oil (1 L)",
+      "quantity": 1,
+      "unit": "L",
+      "unit_price": 145,
+      "category": "Staples",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "4c0be2de-64c8-4ebf-a17a-f2a17428661b",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Seasonal Vegetables Mix",
+      "quantity": 2,
+      "unit": "kg",
+      "unit_price": 75,
+      "category": "Produce",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "0a52b3ea-43ce-4a66-b557-8256485485dd",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Basmati Rice (5 kg)",
+      "quantity": 1,
+      "unit": "pack",
+      "unit_price": 340,
+      "category": "Staples",
+      "purchased": true,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "e90544b0-1bed-487a-9a9f-6683915a9348",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Toor Dal (1 kg)",
+      "quantity": 1,
+      "unit": "kg",
+      "unit_price": 165,
+      "category": "Staples",
+      "purchased": true,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "088b7e2f-0b9b-462f-8d8c-4e95839ad24d",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Fresh Milk (1 L)",
+      "quantity": 4,
+      "unit": "L",
+      "unit_price": 64,
+      "category": "Dairy",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "b1a1a500-0335-4bc5-abcb-540cbb80dabc",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Whole Wheat Atta (5 kg)",
+      "quantity": 1,
+      "unit": "pack",
+      "unit_price": 235,
+      "category": "Staples",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "c7927b07-f6d0-4dba-b6d4-2fefbd2e3115",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Cooking Oil (1 L)",
+      "quantity": 1,
+      "unit": "L",
+      "unit_price": 145,
+      "category": "Staples",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "dda81409-472c-4ef4-aad2-1f41c1ddbb3a",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Seasonal Vegetables Mix",
+      "quantity": 2,
+      "unit": "kg",
+      "unit_price": 75,
+      "category": "Produce",
+      "purchased": false,
+      "plan_period": "weekly",
+      "is_demo_price": true,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    }
+  ],
+  "expiry_products": [
+    {
+      "id": "332f9825-01ca-46c9-b45f-3be95ab9f2a2",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Amul Taaza Toned Milk",
+      "category": "Dairy",
+      "manufacturing_date": "2026-11-16",
+      "expiry_date": "2026-11-26",
+      "batch_number": "AM2611A",
+      "ocr_confirmed": true,
+      "notes": "Opened carton in hostel fridge",
+      "image_data": null,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "d59227c9-1d4d-4386-bab7-6f315632d873",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Whole Wheat Bread",
+      "category": "Bakery",
+      "manufacturing_date": "2026-11-25",
+      "expiry_date": "2026-11-30",
+      "batch_number": "BR902",
+      "ocr_confirmed": true,
+      "notes": "Best before 5 days from mfg",
+      "image_data": null,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "4cfb5952-516e-4075-a4ad-f146f796f29d",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Tata Sampann Toor Dal",
+      "category": "Staples",
+      "manufacturing_date": "2026-10-29",
+      "expiry_date": "2027-04-22",
+      "batch_number": "TS4418",
+      "ocr_confirmed": true,
+      "notes": "Sealed 1kg pack",
+      "image_data": null,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "ab5fd3ea-a383-4f60-9a80-80461e490a79",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Local Spice Mix Packet",
+      "category": "Condiments",
+      "manufacturing_date": null,
+      "expiry_date": null,
+      "batch_number": "",
+      "ocr_confirmed": false,
+      "notes": "Label smudged - expiry date not verified yet",
+      "image_data": null,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "9c0c3c6d-61d9-41a1-a6fb-f2073a548558",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Amul Taaza Toned Milk",
+      "category": "Dairy",
+      "manufacturing_date": "2026-11-16",
+      "expiry_date": "2026-11-26",
+      "batch_number": "AM2611A",
+      "ocr_confirmed": true,
+      "notes": "Opened carton in hostel fridge",
+      "image_data": null,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "4413f359-e5e6-452f-bfbb-3c8bcc257959",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Whole Wheat Bread",
+      "category": "Bakery",
+      "manufacturing_date": "2026-11-25",
+      "expiry_date": "2026-11-30",
+      "batch_number": "BR902",
+      "ocr_confirmed": true,
+      "notes": "Best before 5 days from mfg",
+      "image_data": null,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "2bc33a00-1712-433b-8697-c16052d4762e",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Tata Sampann Toor Dal",
+      "category": "Staples",
+      "manufacturing_date": "2026-10-29",
+      "expiry_date": "2027-04-22",
+      "batch_number": "TS4418",
+      "ocr_confirmed": true,
+      "notes": "Sealed 1kg pack",
+      "image_data": null,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    },
+    {
+      "id": "9a49cf2e-8b4e-4c62-b391-b9c3ada57311",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Local Spice Mix Packet",
+      "category": "Condiments",
+      "manufacturing_date": null,
+      "expiry_date": null,
+      "batch_number": "",
+      "ocr_confirmed": false,
+      "notes": "Label smudged - expiry date not verified yet",
+      "image_data": null,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "2bd82e6c-2570-4361-93d0-995c38ad4ee6",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "invoice_number": "INV-2026-1001",
+      "customer_name": "Student User",
+      "customer_email": "student@smartbudget.in",
+      "items": [
+        {
+          "name": "Basmati Rice (5 kg)",
+          "quantity": 1,
+          "unit": "pack",
+          "unit_price": 340,
+          "total": 340
+        },
+        {
+          "name": "Toor Dal (1 kg)",
+          "quantity": 1,
+          "unit": "kg",
+          "unit_price": 165,
+          "total": 165
+        },
+        {
+          "name": "Fresh Milk (1 L)",
+          "quantity": 4,
+          "unit": "L",
+          "unit_price": 64,
+          "total": 256
+        }
+      ],
+      "subtotal": 761,
+      "tax": 38.05,
+      "delivery_charge": 25,
+      "discount": 40,
+      "grand_total": 784.05,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "7f975077-4236-43cf-bb24-bc3b28a3f24e",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "invoice_number": "INV-2026-1001",
+      "customer_name": "Student User",
+      "customer_email": "student@smartbudget.in",
+      "items": [
+        {
+          "name": "Basmati Rice (5 kg)",
+          "quantity": 1,
+          "unit": "pack",
+          "unit_price": 340,
+          "total": 340
+        },
+        {
+          "name": "Toor Dal (1 kg)",
+          "quantity": 1,
+          "unit": "kg",
+          "unit_price": 165,
+          "total": 165
+        },
+        {
+          "name": "Fresh Milk (1 L)",
+          "quantity": 4,
+          "unit": "L",
+          "unit_price": 64,
+          "total": 256
+        }
+      ],
+      "subtotal": 761,
+      "tax": 38.05,
+      "delivery_charge": 25,
+      "discount": 40,
+      "grand_total": 784.05,
+      "created_at": "2026-11-28T10:08:00.936Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "93448196-9779-4a85-ad17-c4c11a220ebd",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "type": "budget_exceeded",
+      "title": "Online Shopping Budget Exceeded",
+      "message": "You spent ₹1,000 on Online Shopping against your ₹800 monthly limit (+₹200 over).",
+      "severity": "warning",
+      "is_read": false,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "ba4a2ed5-11dd-4a10-8fe5-2faefb5e0ec3",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "type": "product_expired",
+      "title": "Expired Product Alert",
+      "message": "Amul Taaza Toned Milk has expired. Do not consume it and discard safely.",
+      "severity": "danger",
+      "is_read": false,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "bceff6c5-81a4-4ca8-b94f-5ecbd6d5d660",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "type": "product_expiring",
+      "title": "Product Expiring Soon",
+      "message": "Whole Wheat Bread expires in 2 days. Plan to use it soon.",
+      "severity": "warning",
+      "is_read": false,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "56969e08-3cd3-41f0-80d1-a7c2ae4b9c56",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "type": "bill_due",
+      "title": "Upcoming Bill Payment",
+      "message": "Mobile Prepaid Recharge (₹299) is due in 4 days.",
+      "severity": "info",
+      "is_read": false,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    },
+    {
+      "id": "06360778-ab01-40e7-83c8-57db4321e4f0",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "type": "savings_milestone",
+      "title": "Laptop Savings Milestone",
+      "message": "You have saved ₹12,000 (26.7%) towards your ₹45,000 Laptop goal!",
+      "severity": "success",
+      "is_read": false,
+      "created_at": "2026-11-28T09:56:53.380Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "82ddda97-e667-46d8-bc47-ac9802df61a0",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Student Music Plan",
+      "amount": 59,
+      "billing_cycle": "monthly",
+      "next_renewal_date": "2026-12-03",
+      "category": "Entertainment",
+      "is_active": true
+    },
+    {
+      "id": "7ef9bba5-28c8-4ff5-8e6a-5dcb967de426",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Cloud Storage 100GB",
+      "amount": 130,
+      "billing_cycle": "monthly",
+      "next_renewal_date": "2026-12-10",
+      "category": "Utilities",
+      "is_active": true
+    },
+    {
+      "id": "bc39588b-e312-4259-946d-e69b633a4665",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Student Music Plan",
+      "amount": 59,
+      "billing_cycle": "monthly",
+      "next_renewal_date": "2026-12-03",
+      "category": "Entertainment",
+      "is_active": true
+    },
+    {
+      "id": "a5fdc718-e5f5-4df0-89ea-b2637713822d",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Cloud Storage 100GB",
+      "amount": 130,
+      "billing_cycle": "monthly",
+      "next_renewal_date": "2026-12-10",
+      "category": "Utilities",
+      "is_active": true
+    }
+  ],
+  "bills": [
+    {
+      "id": "bd46d458-a5a3-4546-a04b-bdbc327958be",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Mobile Prepaid Recharge",
+      "amount": 299,
+      "due_date": "2026-12-02",
+      "category": "Internet/Mobile",
+      "is_paid": false
+    },
+    {
+      "id": "fc5b71f4-f4ff-41d1-b5a5-c465ad45db63",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "name": "Hostel Electricity Share",
+      "amount": 350,
+      "due_date": "2026-12-07",
+      "category": "Utilities",
+      "is_paid": false
+    },
+    {
+      "id": "ae1c1f7f-7c1d-4456-87e0-116c2f44dbd5",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Mobile Prepaid Recharge",
+      "amount": 299,
+      "due_date": "2026-12-02",
+      "category": "Internet/Mobile",
+      "is_paid": false
+    },
+    {
+      "id": "34a208c4-7643-4848-b129-23144ea80424",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "name": "Hostel Electricity Share",
+      "amount": 350,
+      "due_date": "2026-12-07",
+      "category": "Utilities",
+      "is_paid": false
+    }
+  ],
+  "learning_progress": [
+    {
+      "id": "f2cb73f2-8fd9-456e-b4e8-e00907c4a656",
+      "user_id": "a5d10d8a-c973-4ead-aaa7-46c7700b4dda",
+      "completed_articles": [
+        "emergency-fund-101"
+      ],
+      "watched_videos": [],
+      "completed_awareness": [],
+      "quiz_scores": {},
+      "badges": [
+        "Smart Starter",
+        "Savings Challenger"
+      ],
+      "challenges_completed": [
+        "no-impulse-day",
+        "weekly-500"
+      ],
+      "updated_at": "2026-12-07T09:37:49.040Z"
+    },
+    {
+      "id": "7c11588b-6b39-4f1d-b3da-44fe69949195",
+      "user_id": "89309d22-6903-494a-accf-07476de1cf5a",
+      "completed_articles": [
+        "emergency-fund-101"
+      ],
+      "watched_videos": [],
+      "completed_awareness": [],
+      "quiz_scores": {},
+      "badges": [
+        "Smart Starter"
+      ],
+      "challenges_completed": [
+        "no-impulse-day"
+      ],
+      "updated_at": "2026-11-28T10:08:00.936Z"
+    }
+  ]
+}
